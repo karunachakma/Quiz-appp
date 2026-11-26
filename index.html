@@ -1,0 +1,127 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Knowledge Quiz App</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <!-- Start Screen -->
+        <section id="startScreen" class="screen active">
+
+            <div class="logo">🎓</div>
+
+            <h1>Knowledge Quiz</h1>
+
+            <p>Test your general knowledge with multiple-choice questions!</p>
+
+            <div class="quiz-info">
+
+                <div>
+                    <h2>10</h2>
+                    <p>Questions</p>
+                </div>
+
+                <div>
+                    <h2>1 Min</h2>
+                    <p>Per Question</p>
+                </div>
+
+                <div>
+                    <h2>🏆</h2>
+                    <p>Highest Score</p>
+                </div>
+
+            </div>
+
+            <button id="startBtn" class="primary-btn">
+                ▶ Start Quiz
+            </button>
+
+        </section>
+
+
+        <!-- Quiz Screen -->
+        <section id="quizScreen" class="screen">
+
+            <div class="quiz-header">
+
+                <h3 id="questionNumber">Question 1 of 10</h3>
+
+                <div class="timer">
+                    ⏱ <span id="timer">60</span>s
+                </div>
+
+            </div>
+
+            <div class="progress-container">
+                <div id="progressBar"></div>
+            </div>
+
+            <div class="score-box">
+                Score: <span id="score">0</span>
+            </div>
+
+            <div class="question-card">
+
+                <h2 id="questionText">
+                    Question will appear here
+                </h2>
+
+                <div id="answerButtons" class="answers"></div>
+
+                <div id="feedback"></div>
+
+                <button id="nextBtn" class="primary-btn" hidden>
+                    Next →
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- Result Screen -->
+        <section id="resultScreen" class="screen">
+
+            <div class="result-icon">🏆</div>
+
+            <h1>Quiz Completed!</h1>
+
+            <p>Your Final Score</p>
+
+            <div class="final-score">
+                <span id="finalScore">0</span> / 10
+            </div>
+
+            <h3 id="resultMessage">Great Job!</h3>
+
+            <div class="result-buttons">
+
+                <button id="reviewBtn" class="primary-btn">
+                    ☷ Review Answers
+                </button>
+
+                <button id="retryBtn" class="secondary-btn">
+                    ↻ Try Again
+                </button>
+
+            </div>
+
+            <div id="reviewContainer"></div>
+
+        </section>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
